@@ -1,0 +1,7 @@
+{
+  "name": "Codipay",
+  "description": "Smart bill splitting and payment app for restaurants and delivery in Argentina using AI OCR.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
